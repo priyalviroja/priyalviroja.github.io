@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIYAL - SEC_ENG</title>
+    <meta name="description" content="Priyal Viroja — Security Engineer, Penetration Tester, Vulnerability Researcher & IoT Threat Modeler.">
+    <meta property="og:title" content="PRIYAL // SEC_ENG">
+    <meta property="og:description" content="I break systems & assumptions, and help patch 'em. Security Engineering, VAPT, Cloud & IoT Security.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="image/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/modern.css">
+</head>
+<body class="twisted-theme">
+    
+    <!-- Corrupted Memory Canvas -->
+    <canvas id="corruption-canvas"></canvas>
+
+    <!-- CRT Overlays -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <div class="grid-layout">
+        <!-- Sidebar Navigation -->
+        <nav class="side-nav">
+            <div class="nav-branding glitch" data-text="PRIYAL">PRIYAL</div>
+            <div class="nav-status">
+                <span class="status-dot"></span>
+                <span class="decrypt-text">SYS_ONLINE</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" class="glitch-hover" data-text="//01_ABOUT">//01_ABOUT</a></li>
+                <li><a href="#expertise" class="glitch-hover" data-text="//02_EXPERTISE">//02_EXPERTISE</a></li>
+                <li><a href="#console" class="glitch-hover" data-text="//03_CONSOLE">//03_CONSOLE</a></li>
+                <li><a href="https://priyalviroja.in" target="_blank" rel="noopener noreferrer" class="glitch-hover" data-text="//04_BLOG">//04_BLOG</a></li>
+            </ul>
+            <div class="nav-footer">
+                <br><span class="decrypt-text">PORT 8080</span><br><span class="decrypt-text">SEC_ENG</span>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-decorative">
+                    <a href="https://github.com/priyalviroja/" target="_blank" rel="noopener noreferrer" class="dec-line decrypt-text glitch-hover link-blend" data-text="> SYS.GITHUB">> SYS.GITHUB</a>
+                    <a href="https://linkedin.com/in/priyalviroja" target="_blank" rel="noopener noreferrer" class="dec-line decrypt-text glitch-hover link-blend" data-text="> SYS.LINKEDIN">> SYS.LINKEDIN</a>
+                    <span class="dec-line decrypt-text">SYS.CORE.INIT</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <div class="intro-massive decrypt-text">// I'M PRIYAL.</div>
+                    <div class="glitch massive-text" data-text="I BREAK">I BREAK</div>
+                    <div class="glitch massive-text outline-text" data-text="SYSTEMS &">SYSTEMS &</div>
+                    <div class="glitch massive-text" data-text="ASSUMPTIONS,">ASSUMPTIONS,</div>
+                </h1>
+                
+                <div class="hero-subtitle-block">
+                    <div class="subtitle-accent"></div>
+                    <p class="decrypt-text">
+                        AND HELP PATCH 'EM.
+                    </p>
+                    <p class="sub-detail decrypt-text">
+                        AI-infused Security Engineer, Penetration Tester, Vulnerability Tinkerer & Internet of Things Threat Modeler!
+                    </p>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section-about">
+                <h2 class="section-heading glitch" data-text="SYS.BIO">SYS.BIO</h2>
+                <div class="bio-content">
+                    <p class="decrypt-text">Over a decade of experience, primarily focused on VAPT, Architecture Reviews, Security Engineering, DevSecOps, Information Security Compliances, and Vulnerability Research.</p>
+                    <p class="decrypt-text">Worked with startups and fast-growing companies, leading teams and initiatives to embed security from the ground up.</p>
+                    <p class="decrypt-text">In my spare time, I enjoy hunting for security bugs and keeping up with the digital evolution and hacker culture. On the whole, I work with anything that revolves around security landscape.</p>
+                </div>
+                <div class="career-trajectory" id="career-timeline">
+                    <div class="traj-header">
+                        <span class="traj-prompt">root@pv-sec:~#</span> cat /var/log/career.log
+                    </div>
+                    <div class="traj-log">
+                        <div class="traj-entry" data-index="0">
+                            <span class="traj-pid">[PID 001]</span>
+                            <span class="traj-company">WINGIFY</span>
+                            <span class="traj-status status-exited">EXIT_0</span>
+                            <div class="traj-desc">internship — breaking SaaS & building scanners</div>
+                        </div>
+                        <div class="traj-entry" data-index="1">
+                            <span class="traj-pid">[PID 002]</span>
+                            <span class="traj-company">K7_COMPUTING</span>
+                            <span class="traj-status status-exited">EXIT_0</span>
+                            <div class="traj-desc">pentesting · web security research · malware world discovery</div>
+                        </div>
+                        <div class="traj-entry" data-index="2">
+                            <span class="traj-pid">[PID 003]</span>
+                            <span class="traj-company">HUBBLE_CONNECTED</span>
+                            <span class="traj-status status-exited">EXIT_0</span>
+                            <div class="traj-desc">IoT smart baby monitors — tinkering & fixing</div>
+                        </div>
+                        <div class="traj-entry" data-index="3">
+                            <span class="traj-pid">[PID 004]</span>
+                            <span class="traj-company">POSTMAN</span>
+                            <span class="traj-status status-exited">EXIT_0</span>
+                            <div class="traj-desc">all things security</div>
+                        </div>
+                        <div class="traj-entry" data-index="4">
+                            <span class="traj-pid">[PID 005]</span>
+                            <span class="traj-company">GOJEK</span>
+                            <span class="traj-status status-exited">EXIT_0</span>
+                            <div class="traj-desc">software supply chain & infra security</div>
+                        </div>
+                        <div class="traj-entry active-process" data-index="5">
+                            <span class="traj-pid">[PID 006]</span>
+                            <span class="traj-company">TEKION</span>
+                            <span class="traj-status status-active">ACTIVE</span>
+                            <div class="traj-desc">architecting security for scale & growth</div>
+                        </div>
+                    </div>
+                    <div class="traj-footer">
+                        <span class="traj-cursor">█</span> 6 processes loaded. 1 active.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Expertise Section -->
+            <section id="expertise" class="section-checklist">
+                <h2 class="section-heading glitch" data-text="ACTIVE_OPERATIONS">ACTIVE_OPERATIONS</h2>
+                <p class="sys-label" style="margin-bottom: 2rem;">// SCANNING CAPABILITIES AND ACTIVE INFRASTRUCTURE THREAT VECTORS:</p>
+                <div class="checklist-container" id="auto-checklist">
+                    <ul class="hacker-checklist">
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Threat Modeling for Microservices & Cloud-Native Architectures</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Secure DevSecOps Pipelines & SAST/DAST/SCA Automation</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Deep Manual Penetration Testing & Business Logic Flaw Hunting</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Firmware Reverse Engineering & IoT Hardware Security Auditing</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">AI Agent Security & LLM Prompt Injection Defenses</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Software Supply Chain Security & SBOM Verifications</span>
+                        </li>
+                        <li class="check-item">
+                            <span class="check-box">[..]</span>
+                            <span class="check-text">Infrastructure as Code (IaC) Scanning & Cloud Security Posture (CSPM)</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Fractured Console -->
+            <section id="console" class="section-console">
+                <div class="fractured-terminal">
+                    <div class="term-header">
+                        <span class="term-title decrypt-text">/dev/tty0</span>
+                        <div class="term-actions">
+                            <div class="rect"></div>
+                            <div class="rect"></div>
+                            <div class="rect"></div>
+                        </div>
+                    </div>
+                    <div class="term-body" id="term-output">
+                        <div class="log-line"><span class="user">root@pv-sec:~#</span> ./establish_link.sh</div>
+                        <div class="log-sys success">[OK] SECURE SHELL ESTABLISHED</div>
+                        <div class="log-sys">Awaiting command protocol...</div>
+                        <div class="term-input-line">
+                            <span class="user">root@pv-sec:~#</span>
+                            <input type="text" id="term-keyboard-input" placeholder="Type 'help' or command..." aria-label="Terminal command input" autocomplete="off" spellcheck="false">
+                        </div>
+                    </div>
+                    <div class="term-controls">
+                        <button class="brutal-btn" onclick="runConsole('./list_modules.sh')" data-text="./list_modules.sh">./list_modules.sh</button>
+                        <button class="brutal-btn" onclick="runConsole('clear')" data-text="clear">clear</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recognitions -->
+            <section class="section-recognitions">
+                <h2 class="section-heading glitch" data-text="CURIOSITY_DRIVEN_RESEARCH">CURIOSITY_DRIVEN_RESEARCH</h2>
+                <p class="sys-label" style="margin-bottom: 2rem;">// EXPLORING SYSTEMS OUT OF CURIOSITY RESULTED IN RESPONSIBLE DISCLOSURES AT:</p>
+                <div class="scatter-field" id="research-grid-animate">
+                    <span class="scatter-name sz-xl" style="--dx:2%;--dy:8%;--rot:-4deg">GOOGLE</span>
+                    <span class="scatter-name sz-lg" style="--dx:38%;--dy:5%;--rot:-1deg">MICROSOFT</span>
+                    <span class="scatter-name sz-lg" style="--dx:15%;--dy:25%;--rot:2deg">YAHOO</span>
+                    <span class="scatter-name sz-lg" style="--dx:68%;--dy:15%;--rot:3deg">BLACKBERRY</span>
+                    <span class="scatter-name sz-md" style="--dx:5%;--dy:45%;--rot:-2deg">BARRACUDALABS</span>
+                    <span class="scatter-name sz-sm" style="--dx:35%;--dy:55%;--rot:4deg">37SIGNALS</span>
+                    <span class="scatter-name sz-xl" style="--dx:60%;--dy:62%;--rot:1deg">FACEBOOK</span>
+                    <span class="scatter-name sz-md" style="--dx:8%;--dy:72%;--rot:3deg">NOKIA</span>
+                    <span class="scatter-name sz-sm" style="--dx:62%;--dy:40%;--rot:-2deg">GLIPH</span>
+                    <span class="scatter-name sz-xs" style="--dx:75%;--dy:85%;--rot:5deg">ENGINE_YARD</span>
+                    <span class="scatter-name sz-sm" style="--dx:25%;--dy:88%;--rot:-5deg">iFIXIT</span>
+                    <span class="scatter-name sz-xs" style="--dx:45%;--dy:82%;--rot:-3deg">XXX</span>
+                </div>
+            </section>
+
+            <footer class="footer-brutal">
+                <div class="footer-block">
+                    <div class="decrypt-text">SYSTEM.POWEROFF</div>
+                    <div class="social-links">
+                        <a href="https://github.com/priyalviroja/" target="_blank" rel="noopener noreferrer" class="glitch-hover" data-text="GITHUB">GITHUB</a>
+                        <a href="https://linkedin.com/in/priyalviroja" target="_blank" rel="noopener noreferrer" class="glitch-hover" data-text="LINKEDIN">LINKEDIN</a>
+                        <a href="https://priyalviroja.in" target="_blank" rel="noopener noreferrer" class="glitch-hover" data-text="BLOG">BLOG</a>
+                        <a href="#" class="glitch-hover" data-text="TOP ↑">TOP ↑</a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // --- 1. Text Decryption Engine ---
+        const symbols = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()_+-=[]{}|;:',.<>?/";
+        
+        function decryptElement(el) {
+            if (el.dataset.decrypted === "true") return;
+            el.dataset.decrypted = "true";
+            
+            const originalText = el.textContent.trim();
+            if(!el.dataset.original) el.dataset.original = originalText;
+            
+            let iterations = 0;
+            const maxIterations = originalText.length;
+            
+            const interval = setInterval(() => {
+                el.textContent = originalText.split("")
+                    .map((char, i) => {
+                        if (i < iterations) return originalText[i];
+                        if (char === " ") return " ";
+                        return symbols[Math.floor(Math.random() * symbols.length)];
+                    })
+                    .join("");
+                
+                if (iterations >= maxIterations) {
+                    clearInterval(interval);
+                    el.textContent = originalText;
+                }
+                iterations += 1/2; // speed
+            }, 30);
+        }
+
+        // Use Intersection Observer to trigger decryption
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    decryptElement(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.decrypt-text').forEach(el => io.observe(el));
+
+        // --- Live Checklist Animation ---
+        const checkItems = document.querySelectorAll('.check-item');
+        const checklistObserver = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) {
+                checkItems.forEach((item, index) => {
+                    setTimeout(() => {
+                        const box = item.querySelector('.check-box');
+                        box.textContent = '[OK]';
+                        box.classList.add('checked-success');
+                        item.classList.add('item-completed');
+                    }, index * 150); // 150ms delay between checks for rapid execution
+                });
+                checklistObserver.disconnect();
+            }
+        }, { threshold: 0.5 });
+        if(document.getElementById('auto-checklist')) {
+            checklistObserver.observe(document.getElementById('auto-checklist'));
+        }
+
+        // --- Career Trajectory Boot Sequence ---
+        const trajEntries = document.querySelectorAll('.traj-entry');
+        const trajFooter = document.querySelector('.traj-footer');
+        const trajHeader = document.querySelector('.traj-header');
+        const trajObserver = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) {
+                // Show header first
+                if (trajHeader) trajHeader.classList.add('booted');
+                // Boot each entry sequentially
+                trajEntries.forEach((entry, i) => {
+                    setTimeout(() => {
+                        entry.classList.add('booted');
+                    }, 400 + i * 350);
+                });
+                // Show footer after all entries
+                if (trajFooter) {
+                    setTimeout(() => {
+                        trajFooter.classList.add('booted');
+                    }, 400 + trajEntries.length * 350 + 200);
+                }
+                trajObserver.disconnect();
+            }
+        }, { threshold: 0.3 });
+        
+        if(document.getElementById('career-timeline')) {
+            trajObserver.observe(document.getElementById('career-timeline'));
+        }
+
+        // --- Scatter Field Animation ---
+        const scatterNames = document.querySelectorAll('.scatter-name');
+        const scatterObserver = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) {
+                scatterNames.forEach((node, index) => {
+                    setTimeout(() => {
+                        node.classList.add('revealed');
+                    }, index * 200);
+                });
+                scatterObserver.disconnect();
+            }
+        }, { threshold: 0.3 });
+        
+        if(document.getElementById('research-grid-animate')) {
+            scatterObserver.observe(document.getElementById('research-grid-animate'));
+        }
+
+
+        // --- 2. Corrupted Memory Canvas Background ---
+        const canvas = document.getElementById('corruption-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        const fontSize = 14;
+        let width, height, columns, rows;
+        function resize() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+            columns = Math.floor(width / fontSize) + 1;
+            rows = Math.floor(height / fontSize) + 1;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+        
+        let mouseX = width / 2;
+        let mouseY = height / 2;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        // Create random blocks of memory addresses
+        function drawCorruption() {
+            ctx.fillStyle = 'rgba(5, 5, 5, 0.2)'; // fade trail
+            ctx.fillRect(0, 0, width, height);
+
+            ctx.font = `${fontSize}px 'JetBrains Mono'`;
+            
+            // Draw random hex codes occasionally
+            for(let i=0; i<30; i++) {
+                const x = Math.floor(Math.random() * columns) * fontSize;
+                const y = Math.floor(Math.random() * rows) * fontSize;
+                
+                // Distance to mouse for reactivity
+                const dx = x - mouseX;
+                const dy = y - mouseY;
+                const dist = Math.sqrt(dx*dx + dy*dy);
+                
+                if (dist < 150) {
+                    // Near mouse: bright magenta/lime glitch
+                    ctx.fillStyle = Math.random() > 0.5 ? '#FF00FF' : '#CCFF00';
+                    const hex = '0x' + Math.floor(Math.random()*16777215).toString(16).toUpperCase().padStart(6, '0');
+                    ctx.fillText(hex, x, y);
+                } else if (Math.random() < 0.05) {
+                    // Random background noise: dark cyan or grey
+                    ctx.fillStyle = Math.random() > 0.5 ? 'rgba(0, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.05)';
+                    const bin = Math.random() > 0.5 ? '1' : '0';
+                    ctx.fillText(bin, x, y);
+                }
+            }
+            requestAnimationFrame(drawCorruption);
+        }
+        
+        if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            drawCorruption();
+        } else {
+            ctx.fillStyle = '#050505';
+            ctx.fillRect(0,0,width,height);
+        }
+
+        // --- 3. Fractured Terminal Logic ---
+        const termOutput = document.getElementById('term-output');
+        let isTermRunning = false;
+
+        const cmdData = {
+            './list_modules.sh': [
+                { type: 'log-sys', text: 'Scanning expertise domains...' },
+                { type: 'log-sys', text: '[+] Select a module to drill down:' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect Cloud_Security\')">Cloud_Security</button>' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect Product_Security\')">Product_Security</button>' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect Security_Engineering\')">Security_Engineering</button>' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect Red_Teaming\')">Red_Teaming</button>' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect AI_Security\')">AI_Security</button>' },
+                { type: 'log-sys', text: '  -> <button type="button" class="term-link" onclick="runConsole(\'inspect IoT_Security\')">IoT_Security</button>' }
+            ],
+            'inspect Cloud_Security': [
+                { type: 'log-sys', text: '[*] Extracting Cloud Security capabilities...' },
+                { type: 'log-sys success', text: '  - CNAPP Effective Implementation' },
+                { type: 'log-sys success', text: '  - AWS Well-Architected Reviews' },
+                { type: 'log-sys success', text: '  - Cloud Posture Correction (CSPM)' },
+                { type: 'log-sys success', text: '  - Root Cause Analysis & IR' },
+                { type: 'log-sys success', text: '  - Identity & Access Management Hardening' }
+            ],
+            'inspect Product_Security': [
+                { type: 'log-sys', text: '[*] Extracting Product Security capabilities...' },
+                { type: 'log-sys success', text: '  - Secure SDLC Integration' },
+                { type: 'log-sys success', text: '  - Threat Modeling for Microservices' },
+                { type: 'log-sys success', text: '  - Deep Manual VAPT & Logic Flaw Hunting' },
+                { type: 'log-sys success', text: '  - Security Architecture Reviews' },
+                { type: 'log-sys success', text: '  - Developer Security Champion Programs' }
+            ],
+            'inspect Security_Engineering': [
+                { type: 'log-sys', text: '[*] Extracting Security Engineering capabilities...' },
+                { type: 'log-sys success', text: '  - DevSecOps Pipeline Building' },
+                { type: 'log-sys success', text: '  - SAST/DAST/SCA Automation' },
+                { type: 'log-sys success', text: '  - Custom Security Tooling & Scripting' },
+                { type: 'log-sys success', text: '  - WAF & Edge Security Tuning' },
+                { type: 'log-sys success', text: '  - Secrets Management Deployment' }
+            ],
+            'inspect Red_Teaming': [
+                { type: 'log-sys', text: '[*] Extracting Red Teaming capabilities...' },
+                { type: 'log-sys success', text: '  - Assume Breach Simulations' },
+                { type: 'log-sys success', text: '  - APT Emulation & Evasion' },
+                { type: 'log-sys success', text: '  - Lateral Movement & Privilege Escalation' },
+                { type: 'log-sys success', text: '  - Custom Exploit Development' },
+                { type: 'log-sys success', text: '  - Zero-Day Vulnerability Research' }
+            ],
+            'inspect AI_Security': [
+                { type: 'log-sys', text: '[*] Extracting AI Security capabilities...' },
+                { type: 'log-sys success', text: '  - LLM Prompt Injection & Jailbreak Testing' },
+                { type: 'log-sys success', text: '  - Model Inversion & Data Extraction Analysis' },
+                { type: 'log-sys success', text: '  - Securing ML Training Pipelines' },
+                { type: 'log-sys success', text: '  - AI Agent Behavioral Bounds Testing' }
+            ],
+            'inspect IoT_Security': [
+                { type: 'log-sys', text: '[*] Extracting IoT Security capabilities...' },
+                { type: 'log-sys success', text: '  - Firmware Dumping & Reverse Engineering' },
+                { type: 'log-sys success', text: '  - Hardware Protocol Analysis (UART/SPI/JTAG)' },
+                { type: 'log-sys success', text: '  - Wireless Signal Interception (BLE/Zigbee)' },
+                { type: 'log-sys success', text: '  - Embedded Logic Flaw Hunting' }
+            ]
+        };
+
+        const cmdHistory = [];
+        let historyIndex = -1;
+
+        function resolveCommand(cleanedCmd) {
+            if (cmdData[cleanedCmd]) return cmdData[cleanedCmd];
+            const lower = cleanedCmd.toLowerCase();
+            if (lower === 'help') {
+                return [
+                    { type: 'log-sys', text: 'Available commands:' },
+                    { type: 'log-sys success', text: '  ./list_modules.sh    - List all security modules' },
+                    { type: 'log-sys success', text: '  inspect &lt;module&gt;     - Inspect details of a specific module' },
+                    { type: 'log-sys success', text: '  clear                - Clear terminal screen' },
+                    { type: 'log-sys success', text: '  panic                - Trigger emergency system state' }
+                ];
+            }
+            if (lower === 'ls') {
+                return cmdData['./list_modules.sh'];
+            }
+            if (lower.startsWith('inspect')) {
+                const arg = cleanedCmd.slice(7).trim().toLowerCase();
+                const matchedKey = Object.keys(cmdData).find(
+                    (k) => k.toLowerCase() === `inspect ${arg}`
+                );
+                if (matchedKey) return cmdData[matchedKey];
+                return [
+                    { type: 'log-sys error', text: 'Usage: inspect <ModuleName>', plain: true },
+                    { type: 'log-sys', text: 'Available modules: Cloud_Security, Product_Security, Security_Engineering, Red_Teaming, AI_Security, IoT_Security' }
+                ];
+            }
+            return [
+                { type: 'log-sys error', text: `bash: ${cleanedCmd}: command not found`, plain: true },
+                { type: 'log-sys', text: "Type 'help' for a list of available commands." }
+            ];
+        }
+
+        async function runConsole(cmd) {
+            if(isTermRunning) return;
+            const cleanedCmd = cmd.trim();
+            if(!cleanedCmd) return;
+
+            cmdHistory.push(cleanedCmd);
+            historyIndex = cmdHistory.length;
+
+            const inputLine = termOutput.querySelector('.term-input-line');
+
+            if(cleanedCmd.toLowerCase() === 'clear') {
+                termOutput.innerHTML = '';
+                if(inputLine) termOutput.appendChild(inputLine);
+                termOutput.className = 'term-body'; // reset panic
+                return;
+            }
+            
+            isTermRunning = true;
+            
+            // Append command output safely using textContent for user input
+            const cmdLine = document.createElement('div');
+            cmdLine.className = 'log-line';
+            const promptSpan = document.createElement('span');
+            promptSpan.className = 'user';
+            promptSpan.textContent = 'root@pv-sec:~#';
+            cmdLine.appendChild(promptSpan);
+            cmdLine.appendChild(document.createTextNode(' ' + cleanedCmd));
+            if(inputLine) {
+                termOutput.insertBefore(cmdLine, inputLine);
+            } else {
+                termOutput.appendChild(cmdLine);
+            }
+
+            if(cleanedCmd.toLowerCase() === 'panic') {
+                termOutput.classList.add('panic-mode');
+                document.body.classList.add('global-panic');
+                setTimeout(() => document.body.classList.remove('global-panic'), 500);
+                isTermRunning = false;
+                termOutput.scrollTop = termOutput.scrollHeight;
+                return;
+            } else {
+                termOutput.classList.remove('panic-mode');
+            }
+
+            const lines = resolveCommand(cleanedCmd);
+
+            for (let line of lines) {
+                await new Promise(r => setTimeout(r, 200));
+                const logLine = document.createElement('div');
+                logLine.className = line.type;
+                if (line.plain) {
+                    logLine.textContent = line.text;
+                } else {
+                    logLine.innerHTML = line.text;
+                }
+                if(inputLine) {
+                    termOutput.insertBefore(logLine, inputLine);
+                } else {
+                    termOutput.appendChild(logLine);
+                }
+                termOutput.scrollTop = termOutput.scrollHeight;
+            }
+            isTermRunning = false;
+        }
+
+        // Setup terminal keyboard listener and container focus helpers
+        document.addEventListener('DOMContentLoaded', () => {
+            const termInput = document.getElementById('term-keyboard-input');
+            const termOutputContainer = document.getElementById('term-output');
+            if (termInput && termOutputContainer) {
+                termInput.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter') {
+                        const val = termInput.value;
+                        termInput.value = '';
+                        runConsole(val);
+                    } else if (e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        if (historyIndex > 0) {
+                            historyIndex--;
+                            termInput.value = cmdHistory[historyIndex];
+                        }
+                    } else if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        if (historyIndex < cmdHistory.length - 1) {
+                            historyIndex++;
+                            termInput.value = cmdHistory[historyIndex];
+                        } else {
+                            historyIndex = cmdHistory.length;
+                            termInput.value = '';
+                        }
+                    } else if (e.key === 'Tab') {
+                        e.preventDefault();
+                        const val = termInput.value.trim();
+                        const candidates = [
+                            './list_modules.sh', 'help', 'clear', 'panic',
+                            'inspect Cloud_Security', 'inspect Product_Security',
+                            'inspect Security_Engineering', 'inspect Red_Teaming',
+                            'inspect AI_Security', 'inspect IoT_Security'
+                        ];
+                        const match = candidates.find((c) => c.toLowerCase().startsWith(val.toLowerCase()));
+                        if (match) termInput.value = match;
+                    }
+                });
+                
+                termOutputContainer.addEventListener('click', (e) => {
+                    if (e.target.tagName !== 'BUTTON') {
+                        termInput.focus();
+                    }
+                });
+            }
+        });
+
+    </script>
+</body>
+</html>
